@@ -1,6 +1,6 @@
 # Barber shop landing page
 
-A one-page Arabic (right-to-left) landing page for a barber shop in Turbah, Hail, Saudi Arabia. It has a hero section, a services section, opening hours and contact links (phone, map and WhatsApp).
+A one-page Arabic (right-to-left) landing page for a barber shop. It has a hero section, a services section, opening hours and contact links (phone, map and WhatsApp).
 
 | Desktop | Phone |
 |---|---|
